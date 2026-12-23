@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="EXAM MANAGER PRO">
+  <rect width="512" height="512" rx="108" fill="#0f5c54"/>
+  <rect x="92" y="96" width="328" height="320" rx="28" fill="#ffffff"/>
+  <rect x="128" y="138" width="116" height="72" rx="12" fill="#d9f0ec" stroke="#0f5c54" stroke-width="8"/>
+  <rect x="268" y="138" width="116" height="72" rx="12" fill="#fef6e0" stroke="#c98208" stroke-width="8"/>
+  <rect x="128" y="234" width="116" height="72" rx="12" fill="#0f5c54"/>
+  <rect x="268" y="234" width="116" height="72" rx="12" fill="#d9f0ec" stroke="#0f5c54" stroke-width="8"/>
+  <path d="M164 270l18 18 32-34" fill="none" stroke="#ffffff" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="128" y="334" width="256" height="20" rx="10" fill="#178a7d" opacity="0.25"/>
+  <rect x="128" y="334" width="176" height="20" rx="10" fill="#0f5c54"/>
+  <rect x="180" y="68" width="152" height="44" rx="12" fill="#0c4d46"/>
+  <circle cx="256" cy="90" r="9" fill="#fef6e0"/>
+</svg>

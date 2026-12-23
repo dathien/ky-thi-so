@@ -1,0 +1,6 @@
+{
+  "name": "EXAM MANAGER PRO – Quản lý kỳ thi thông minh",
+  "description": "Ứng dụng quản lý và tổ chức kỳ thi thông minh: nhập Excel, đánh số báo danh, chia phòng cân bằng, sơ đồ chỗ ngồi, lịch thi, giám thị, điểm danh, thu bài, xuất hồ sơ Excel/Word/PDF và hoạt động offline.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
